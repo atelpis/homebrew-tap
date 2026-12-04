@@ -1,8 +1,8 @@
 class CtxtraRc < Formula
   desc "Add instruction files and skills to coding-agent sessions (release candidates)"
   homepage "https://github.com/ctxtra/ctxtra"
-  url "https://github.com/ctxtra/ctxtra/archive/refs/tags/v0.7.0.tar.gz"
-  sha256 "f5faf1213ee3e286de8059883f51a7525a9f85a799d3e2b27b40ca7123e158b8"
+  url "https://github.com/ctxtra/ctxtra/archive/refs/tags/v0.7.1.tar.gz"
+  sha256 "b29d935b209ef1ed858fbcd20ecd1e23eeb6051c86d6eaa2b308bf3dc44b0490"
   license "MIT"
   head "https://github.com/ctxtra/ctxtra.git", branch: "main"
 
