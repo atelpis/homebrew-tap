@@ -7,9 +7,9 @@ class Ctxtra < Formula
   head "https://github.com/ctxtra/ctxtra.git", branch: "main"
 
   bottle do
-    root_url "https://github.com/atelpis/homebrew-tap/releases/download/ctxtra-0.8.1"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:  "58caaf30430b81731c7ca4bd7e225a5e41dbafdf6738e4ca3eafc167b0ae93dd"
-    sha256 cellar: :any,                 x86_64_linux: "00e4fb7c25939f5e949a7bf9e03b23277ad59f3ccaac733b25e69967bf733336"
+    root_url "https://github.com/atelpis/homebrew-tap/releases/download/ctxtra-0.8.2"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:  "9b7c7f1b505f7876c9fdfab07f1df3aa310c771a16152e4269a26c62e0248e2f"
+    sha256 cellar: :any,                 x86_64_linux: "98aee2eb0ee06945e4997b8cdf2b6eec87cc1420732bbd71b163153d8cead8d5"
   end
 
   depends_on "go" => :build
